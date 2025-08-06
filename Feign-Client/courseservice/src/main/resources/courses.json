@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "name": "Java Programming",
+    "instructor": "John Doe",
+    "ratings": [
+      {
+        "studentName": "Alice",
+        "stars": 5,
+        "comment": "Great course! Very comprehensive."
+      },
+      {
+        "studentName": "Bob",
+        "stars": 4,
+        "comment": "Good course, but could use more real-world examples."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Spring Boot Essentials",
+    "instructor": "Jane Smith",
+    "ratings": [
+      {
+        "studentName": "Charlie",
+        "stars": 5,
+        "comment": "Loved the hands-on projects!"
+      },
+      {
+        "studentName": "David",
+        "stars": 3,
+        "comment": "Some sections were rushed."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Python for Data Science",
+    "instructor": "Emily Johnson",
+    "ratings": [
+      {
+        "studentName": "Ella",
+        "stars": 5,
+        "comment": "Excellent explanations and examples."
+      },
+      {
+        "studentName": "Frank",
+        "stars": 4,
+        "comment": "Good introduction to data science tools."
+      }
+    ]
+  }
+]
